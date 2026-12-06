@@ -2,8 +2,8 @@
 - **Họ và tên:** Nguyễn Phú Thọ
 - **Mã số sinh viên:** 1150080158
 - **Tên bài Lab:** Lab 2 Mã hóa hiện đại
-- **Link Video thực hành YouTube:** https://www.youtube.com/@akali6054
-- **Link Video thực hành YouTube bổ sung:** https://youtu.be/jZT1U0ShraA
+- **Link Kênh YouTube:** https://www.youtube.com/@akali6054
+- **Link Video:** 
 
 **1. Nội dung đã thực hiện**
 - **Xây dựng hai lớp dùng chung**

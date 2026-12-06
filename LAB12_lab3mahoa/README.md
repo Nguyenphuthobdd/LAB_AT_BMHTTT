@@ -3,7 +3,7 @@
 - **Mã số sinh viên:** 1150080158
 - **Tên bài Lab:** Lab 3 Mã hóa khóa công khai
 - **Link Video thực hành YouTube:** https://www.youtube.com/@akali6054
-- **Link Video thực hành YouTube bổ sung:** chèn sau
+- **Link Video thực hành YouTube bổ sung:** https://youtu.be/jZT1U0ShraA
 
 **1. Nội dung đã thực hiện**
 - **Xây dựng lớp dùng chung**

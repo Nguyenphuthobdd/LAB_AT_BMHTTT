@@ -3,7 +3,7 @@
 - **Mã số sinh viên:** 1150080158
 - **Tên bài Lab:** Lab 2 Mã hóa hiện đại
 - **Link Kênh YouTube:** https://www.youtube.com/@akali6054
-- **Link Video:** 
+- **Link Video:** https://youtu.be/jZT1U0ShraA
 
 **1. Nội dung đã thực hiện**
 - **Xây dựng hai lớp dùng chung**

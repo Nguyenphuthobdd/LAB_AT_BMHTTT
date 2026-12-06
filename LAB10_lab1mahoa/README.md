@@ -2,8 +2,8 @@
 - **Họ và tên:** Nguyễn Phú Thọ
 - **Mã số sinh viên:** 1150080158
 - **Tên bài Lab:** Lab 1 Mã hóa cổ điển
-- **Link Video thực hành YouTube:** https://www.youtube.com/@akali6054
-- **Link Video thực hành YouTube bổ sung:** https://youtu.be/SoR6nMo97DE
+- **Link Kênh YouTube:** https://www.youtube.com/@akali6054
+- **Link Video:** https://youtu.be/SoR6nMo97DE
 
 **1. Nội dung đã thực hiện**
 - **Xây dựng lớp tiện ích đọc và ghi tệp**

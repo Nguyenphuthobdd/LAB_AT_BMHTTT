@@ -2,8 +2,8 @@
 - **Họ và tên:** Nguyễn Phú Thọ
 - **Mã số sinh viên:** 1150080158
 - **Tên bài Lab:** Lab 4 Trao đổi khóa Diffie Hellman và TCP Socket
-- **Link Video thực hành YouTube:** https://www.youtube.com/@akali6054
-- **Link Video thực hành YouTube bổ sung:** chèn sau
+- **Link Kênh YouTube:** https://www.youtube.com/@akali6054
+- **Link Video:** 
 
 **1. Nội dung đã thực hiện**
 - **Xây dựng lớp tiện ích mã hóa và trao đổi khóa**

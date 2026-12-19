@@ -1,5 +1,5 @@
 
-**BÁO CÁO THỰC HÀNH LAB 6**
+**BÁO CÁO THỰC HÀNH LAB 6 **
 - **Họ và tên:** Nguyễn Phú Thọ
 - **Mã số sinh viên:** 1150080158
 - **Lớp:** 11_ĐH_CNPM2

@@ -5,7 +5,7 @@
 - **Lớp:** 11_ĐH_CNPM2
 - **Tên bài Lab:** Lab 6 An toàn mạng và giám sát hệ thống
 - **Link Video thực hành YouTube:** https://www.youtube.com/@akali6054
-- **Link Video thực hành YouTube bổ sung:** 
+- **Link Video thực hành YouTube:** 
 
 **1. Nội dung đã thực hiện**
 - **Chuẩn bị môi trường thực hành**
